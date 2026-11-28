@@ -36,8 +36,13 @@ OpticStudio and no internet connection are needed. This guide is also available 
      ./sb_agf_catalog_explorer-linux-x86_64
      ```
    The first start takes a few seconds while the program unpacks itself; later starts are quicker.
-2. **Search.** The window opens with all the built-in catalogs loaded. Pick one catalog from the **Catalog**
-   drop-down, type part of a name into **Name contains**, or type a filter (below) and press Enter.
+2. **Search.** The window opens with all the built-in catalogs loaded. Tick the catalogs to search in the
+   **Catalog** drop-down (any number; **All** ticks or clears every one), type part of a name into
+   **Name contains**, or type a filter (below) and press Enter. **Clear** resets the search and ticks every
+   catalog again.
+
+   ![BK7 and its equivalents in the OHARA, SCHOTT and SUMITA catalogs](screenshots/agf_catalogs.png)
+
 3. **Sort** by clicking a column header (again to reverse). **Columns…** chooses which properties are shown.
 4. **Right-click** a glass for its full property sheet, its dispersion curve, or to add it to your custom catalog.
    Double-click copies the glass name.
